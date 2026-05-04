@@ -1,0 +1,47 @@
+# Secrets — CRITICAL
+.env
+*.env
+*.key
+*.pem
+secrets.json
+config.local.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node / JS
+node_modules/
+.next/
+dist/
+.env.local
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build artifacts
+*.exe
+*.dll
+*.obj
+*.o
+*.bin
+*.log
+
+# Claude Code
+.claude/
